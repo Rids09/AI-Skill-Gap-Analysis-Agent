@@ -23,5 +23,5 @@ As a fresher, it's hard to know exactly what industry standards are for roles li
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/ai-skill-gap-agent.git](https://github.com/your-username/ai-skill-gap-agent.git)
+   git clone [https://github.com/Rids09/ai-skill-gap-agent.git](https://github.com/Rids09/ai-skill-gap-agent.git)
    cd ai-skill-gap-agent
